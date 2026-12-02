@@ -16,7 +16,7 @@ function updateTab(tab, url) {
   tab.dataset.url = url;
 
   // remove connection to previous page. probly the worst code ever
-  if (prevURL && pages[prevURL].connectedTabs && pages[prevURL].connectedTabs.find(tab) {
+  if (prevURL && pages[prevURL].connectedTabs && pages[prevURL].connectedTabs.find(tab)) {
     const index = pages[prevURL].connectedTabs.indexOf(tab);
     pages[prevURL].connectedTabs.splice(index, 1);
   }
